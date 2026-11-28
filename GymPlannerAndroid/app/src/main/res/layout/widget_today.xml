@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_bg"
+    android:padding="14dp">
+    <TextView
+        android:id="@+id/w_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:textColor="#8D8A82"
+        android:letterSpacing="0.08"
+        android:maxLines="1"
+        android:text="TODAY" />
+    <TextView
+        android:id="@+id/w_focus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="#F1EFE8"
+        android:fontFamily="serif"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text="Today" />
+    <TextView
+        android:id="@+id/w_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#D8D5CC"
+        android:layout_marginTop="6dp"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="7"
+        android:ellipsize="end"
+        android:text="" />
+</LinearLayout>

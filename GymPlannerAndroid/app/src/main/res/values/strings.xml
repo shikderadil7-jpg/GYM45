@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Planner</string>
+    <string name="widget_today_name">Today’s workout</string>
+    <string name="widget_today_desc">Today’s focus and exercise list</string>
+    <string name="widget_week_name">Week plan &amp; streak</string>
+    <string name="widget_week_desc">Seven-day plan with progress and streak</string>
+    <string name="widget_care_name">Skin &amp; hair care</string>
+    <string name="widget_care_desc">Today’s skin and hair routine</string>
+    <string name="widget_plank_name">Plank timer</string>
+    <string name="widget_plank_desc">One tap to open the plank timer</string>
+</resources>
